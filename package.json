@@ -1,0 +1,12 @@
+{
+  "name": "ba-agent-monorepo",
+  "private": true,
+  "description": "Root scripts — app code lives in frontend/ and backend/",
+  "scripts": {
+    "dev": "npm run dev --prefix frontend",
+    "dev:turbo": "npm run dev:turbo --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "lint": "npm run lint --prefix frontend",
+    "install:frontend": "npm install --prefix frontend"
+  }
+}
